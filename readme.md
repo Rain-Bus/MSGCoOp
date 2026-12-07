@@ -1,5 +1,6 @@
 # MSGCoOp: Visual-Language Prompt Tuning with Knowledge-guided Context Optimization
 
+[![IEEE](https://img.shields.io/badge/IEEE-ICVRV%202025-00629B.svg)](https://doi.org/10.1109/ICVRV67992.2025.00073)
 [![Paper](https://img.shields.io/badge/arXiv-Paper-brightgreen.svg)](https://arxiv.org/abs/2507.21786)
 [![Code](https://img.shields.io/badge/Code-GitHub-blueviolet.svg)](https://github.com/Rain-Bus/MSGCoOp)
 
@@ -40,11 +41,13 @@ These results highlight that MSGCoOp's integration of multi-prompt learning and 
 
 If you use our work, please cite:
 ```bibtex
-@inproceedings{msgcoop24,
-    title={Visual-Language Prompt Tuning with Knowledge-guided Context Optimization},
-    author={Zhaolong Wang},
-    booktitle={arxiv},
-    year={2024}
+@inproceedings{msgcoop2025,
+  author    = {Wang, Zhaolong and Sun, Tongfeng and Du, Mingzheng and Huang, Yachao and Xu, Xinzheng and Li, Zhongnian},
+  title     = {MSGCoOp: Multiple Semantic-Guided Context Optimization for Few-Shot Learning},
+  booktitle = {2025 International Conference on Virtual Reality and Visualization (ICVRV)},
+  year       = {2025},
+  pages      = {384--389},
+  doi        = {10.1109/ICVRV67992.2025.00073}
 }
 ```
 
